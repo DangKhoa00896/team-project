@@ -14,7 +14,7 @@ const pool = mysql.createPool({
   allowPublicKeyRetrieval: true,
 });
 
-app.get('/api/products', async (req, res) => {
+app.get(['/api/products', '/api/v1/products'], async (req, res) => {
   try {
     const [rows] = await pool.query('SELECT * FROM products');
     res.json(rows);

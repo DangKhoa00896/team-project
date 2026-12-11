@@ -10,3 +10,7 @@ Route::get('/user', function (Request $request) {
 Route::get('/users', function () {
     return \App\Models\User::all();
 });
+
+Route::get('/v1/users', function () {
+    return \App\Models\User::all();
+});
