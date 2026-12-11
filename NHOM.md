@@ -1,4 +1,4 @@
 # Thong tin nhom
-- Leader: Truong Hoang Dang Khoa
+- Leader: Khoa (nhom truong)
 - Thanh vien A: Laravel API
 - Thanh vien B: Node API + React
